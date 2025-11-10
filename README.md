@@ -1,5 +1,7 @@
 # fal.ai MCP Server
 
+[![smithery badge](https://smithery.ai/badge/@M1Vision/fal-ai-mcp)](https://smithery.ai/server/@M1Vision/fal-ai-mcp)
+
 A Model Context Protocol (MCP) server for interacting with fal.ai models and services.
 
 ## Features
